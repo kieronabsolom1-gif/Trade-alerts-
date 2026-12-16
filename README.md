@@ -55,7 +55,7 @@ The **Run workflow** button works at any time. If the market is already closed, 
 
 A private repository on GitHub's free plan includes about **2,000 minutes a month**. This workflow should use **about 1,000 minutes a month**, leaving headroom.
 
-A full Book A download and rule check took about 3 seconds on a test run. GitHub also spends time checking out the repo and installing Python and Node. With those caches warm, plan on about 1–2 minutes per scan. The schedule starts about 122 runs a week, and about 119 of those download data (roughly 520 downloading runs a month). 520 × 2 minutes is about 1,040 minutes. Runs that exit because the market is closed add only a little.
+The first GitHub run, including a cold install of Python and Node, finished in about 30 seconds. Later runs reuse those caches. The schedule starts about 122 runs a week, and about 119 of those download data (roughly 520 a month). At under a minute each, that is roughly 300–500 minutes a month. If setup is slower, 1,000 minutes is a safe ceiling. Runs at the edges that find the market already closed add only a little.
 
 Each run stops itself after 8 minutes, so one stuck download cannot use the whole month.
 
