@@ -1,0 +1,120 @@
+{
+  "open": [
+    {
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "side": "long",
+      "entry": 26732.4,
+      "stop": 25282,
+      "target": 27486,
+      "size": 0.3,
+      "risk_pct": 0.0175,
+      "opened": "2026-12-09T12:24:11-06:00",
+      "note": "Book A rule; replaced the closed NAS 5-day short (closed 0.9 @ 26746.4 and 0.1 @ 26732.4)"
+    },
+    {
+      "rule": "SPX_BB2.5_4h",
+      "instrument": "SPX500USD",
+      "side": "long",
+      "entry": 7049.1,
+      "stop": 6734.2,
+      "target": 7166.0,
+      "size": 1.3,
+      "risk_pct": 0.0164,
+      "opened": "2026-12-10T17:14:40-06:00",
+      "note": "Kieron approved; exit on 4h close back above 20-bar middle band or stop; Kieron asked Dec 11 11:34 AM CT for a TP at the middle band, TP 7166 placed in TradingView"
+    }
+  ],
+  "alerted": [
+    {
+      "kind": "entry",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-09 10:00:00-05:00"
+    },
+    {
+      "kind": "skipped",
+      "rule": "XAU_BRK2_TP1_D",
+      "instrument": "XAUUSD",
+      "bar": "2026-12-09 17:00:00-05:00",
+      "why": "rule 15"
+    },
+    {
+      "kind": "pending_flip",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-10 14:00:00-05:00"
+    },
+    {
+      "kind": "entry",
+      "rule": "SPX_BB2.5_4h",
+      "instrument": "SPX500USD",
+      "bar": "2026-12-10 14:00:00-05:00"
+    },
+    {
+      "kind": "pending_flip",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-10 17:00:00-05:00"
+    },
+    {
+      "kind": "entry",
+      "rule": "XAU_BRK2_TP1_D",
+      "instrument": "XAUUSD",
+      "bar": "2026-12-10 17:00:00-05:00"
+    },
+    {
+      "kind": "entry",
+      "rule": "SPX_BB2.5_4h",
+      "instrument": "SPX500USD",
+      "bar": "2026-12-10 17:00:00-05:00"
+    },
+    {
+      "kind": "skipped",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-10 14:00:00-05:00",
+      "why": "one side per day"
+    },
+    {
+      "kind": "entry",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-14 10:00:00-05:00"
+    },
+    {
+      "kind": "pending_flip",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-15 14:00:00-05:00"
+    },
+    {
+      "kind": "pending_flip",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-15 17:00:00-05:00"
+    },
+    {
+      "kind": "skipped",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-15 14:00:00-05:00",
+      "why": "one side per day"
+    }
+  ],
+  "day_side_scanner": {
+    "SPX500USD": {
+      "date": "2026-12-10",
+      "side": "long"
+    },
+    "XAUUSD": {
+      "date": "2026-12-10",
+      "side": "short"
+    },
+    "NAS100USD": {
+      "date": "2026-12-14",
+      "side": "long"
+    }
+  },
+  "pending_flips": []
+}
