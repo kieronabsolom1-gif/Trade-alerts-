@@ -5,6 +5,8 @@ Three scanners check the markets once an hour while they are open, then send eac
 * **Book A** watches NAS100, SPX500, US30, and gold.
 * **Gold 20-day** watches for a completed daily gold breakout.
 * **5-day breakout** watches Nasdaq and gold during the day, before the daily bar has closed.
+* **Bingo gold** watches for a 4h gold pullback, longs above the 50-day average and shorts below it.
+* **Bingo Nasdaq** watches for a Nasdaq breakout or pullback, and texts only after a 1h confirmation.
 
 Book A's trading rules are unchanged. If one scanner fails, the others still run.
 
@@ -59,7 +61,7 @@ The **Run workflow** button works at any time. If the market is already closed, 
 
 A private repository on GitHub's free plan includes about **2,000 minutes a month**. This workflow should use **about 1,000 minutes a month**, leaving headroom.
 
-The first GitHub run, with only Book A and a cold install, finished in about 30 seconds. Three scanners share that same hourly job, so plan on about a minute once caches are warm. The schedule starts about 122 runs a week, and about 119 of those download data (roughly 520 a month). At about a minute each, that is roughly 500–700 minutes a month, inside the 2,000. If setup is slower, 1,200 minutes is a safe ceiling. Runs at the edges that find the market already closed add only a little.
+The first GitHub run, with only Book A and a cold install, finished in about 30 seconds. Five scanners now share that hourly job. A warm run is still about a minute, because the extra scanners reuse the same hourly download. About 520 downloading runs a month at one minute each is roughly 500–700 minutes, inside the 2,000. If setup is slower, 1,200 minutes is a safe ceiling. Runs at the edges that find the market already closed add only a little.
 
 Each run stops itself after 8 minutes, so one stuck download cannot use the whole month.
 
@@ -70,6 +72,9 @@ Each book is a folder under `scanners/` with a `scan.py`. The hourly job runs ev
 * Book A is `scanners/book_a/`. Its state file is `scanners/book_a/bookA_state.json`.
 * Gold 20-day is `scanners/gold_20d/`.
 * The Nasdaq and gold 5-day breakout is `scanners/breakout_5d/`.
+* Bingo gold is `scanners/bingo_xauusd/`. Bingo Nasdaq is `scanners/bingo_nas100/`.
+
+The weekday noon all-clear note was not added. It calls `hybrid_s2a.py` and reads that script's trade file and results file, and those were not included. Bingo can keep running that report where it already lives.
 
 Another book is another folder with a `scan.py`. No workflow change is required.
 

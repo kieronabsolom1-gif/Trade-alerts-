@@ -1,0 +1,1 @@
+# One alert per line, starting with YYYY-MM-DD. Three alerts per calendar month.

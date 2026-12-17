@@ -1,0 +1,903 @@
+date,event,source,title,speaker,estimated
+2018-01-04,ADP,ALFRED,,,no
+2018-01-05,NFP,ALFRED,,,no
+2018-01-11,PPI,ALFRED,,,no
+2018-01-12,CPI,ALFRED,,,no
+2018-01-12,RETAIL,ALFRED,,,no
+2018-01-26,GDP,ALFRED,,,no
+2018-01-31,ADP,ALFRED,,,no
+2018-01-31,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2018-02-02,NFP,ALFRED,,,no
+2018-02-13,CHAIR_SPEECH,federalreserve.gov JSON,Remarks at the Ceremonial Swearing-in,Chairman Jerome H. Powell,no
+2018-02-14,CPI,ALFRED,,,no
+2018-02-14,RETAIL,ALFRED,,,no
+2018-02-15,PPI,ALFRED,,,no
+2018-02-27,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chairman Jerome H. Powell,no
+2018-02-28,GDP,ALFRED,,,no
+2018-03-07,ADP,ALFRED,,,no
+2018-03-09,NFP,ALFRED,,,no
+2018-03-13,CPI,ALFRED,,,no
+2018-03-14,PPI,ALFRED,,,no
+2018-03-14,RETAIL,ALFRED,,,no
+2018-03-21,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2018-03-28,GDP,ALFRED,,,no
+2018-04-04,ADP,ALFRED,,,no
+2018-04-06,CHAIR_SPEECH,federalreserve.gov JSON,The Outlook for the U.S. Economy,Chairman Jerome H. Powell,no
+2018-04-06,NFP,ALFRED,,,no
+2018-04-10,PPI,ALFRED,,,no
+2018-04-11,CPI,ALFRED,,,no
+2018-04-16,RETAIL,ALFRED,,,no
+2018-04-27,GDP,ALFRED,,,no
+2018-05-02,ADP,ALFRED,,,no
+2018-05-02,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2018-05-04,NFP,ALFRED,,,no
+2018-05-08,CHAIR_SPEECH,federalreserve.gov JSON,Monetary Policy Influences on Global Financial Conditions and International Capital Flows,Chairman Jerome H. Powell,no
+2018-05-09,PPI,ALFRED,,,no
+2018-05-10,CPI,ALFRED,,,no
+2018-05-15,RETAIL,ALFRED,,,no
+2018-05-25,CHAIR_SPEECH,federalreserve.gov JSON,Financial Stability and Central Bank Transparency,Chairman Jerome H. Powell,no
+2018-05-25,RETAIL,ALFRED,,,no
+2018-05-30,ADP,ALFRED,,,no
+2018-05-30,GDP,ALFRED,,,no
+2018-06-01,NFP,ALFRED,,,no
+2018-06-12,CPI,ALFRED,,,no
+2018-06-13,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2018-06-13,PPI,ALFRED,,,no
+2018-06-14,RETAIL,ALFRED,,,no
+2018-06-20,CHAIR_SPEECH,federalreserve.gov JSON,Monetary Policy at a Time of Uncertainty and Tight Labor Markets,Chairman Jerome H. Powell,no
+2018-06-28,GDP,ALFRED,,,no
+2018-07-05,ADP,ALFRED,,,no
+2018-07-06,NFP,ALFRED,,,no
+2018-07-11,PPI,ALFRED,,,no
+2018-07-12,CPI,ALFRED,,,no
+2018-07-16,RETAIL,ALFRED,,,no
+2018-07-17,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chairman Jerome H. Powell,no
+2018-07-27,GDP,ALFRED,,,no
+2018-07-31,GDP,ALFRED,,,no
+2018-08-01,ADP,ALFRED,,,no
+2018-08-01,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2018-08-03,NFP,ALFRED,,,no
+2018-08-09,PPI,ALFRED,,,no
+2018-08-10,CPI,ALFRED,,,no
+2018-08-15,RETAIL,ALFRED,,,no
+2018-08-24,CHAIR_SPEECH,federalreserve.gov JSON,Monetary Policy in a Changing Economy,Chairman Jerome H. Powell,no
+2018-08-29,GDP,ALFRED,,,no
+2018-09-06,ADP,ALFRED,,,no
+2018-09-07,NFP,ALFRED,,,no
+2018-09-12,PPI,ALFRED,,,no
+2018-09-13,CPI,ALFRED,,,no
+2018-09-14,RETAIL,ALFRED,,,no
+2018-09-26,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2018-09-27,CHAIR_SPEECH,federalreserve.gov JSON,Brief Remarks on the U.S. Economy,Chairman Jerome H. Powell,no
+2018-09-27,GDP,ALFRED,,,no
+2018-10-02,CHAIR_SPEECH,federalreserve.gov JSON,Monetary Policy and Risk Management at a Time of Low Inflation and Low Unemployment,Chairman Jerome H. Powell,no
+2018-10-03,ADP,ALFRED,,,no
+2018-10-05,NFP,ALFRED,,,no
+2018-10-10,PPI,ALFRED,,,no
+2018-10-11,CPI,ALFRED,,,no
+2018-10-15,RETAIL,ALFRED,,,no
+2018-10-26,GDP,ALFRED,,,no
+2018-10-31,ADP,ALFRED,,,no
+2018-11-02,NFP,ALFRED,,,no
+2018-11-08,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2018-11-09,PPI,ALFRED,,,no
+2018-11-14,CPI,ALFRED,,,no
+2018-11-15,RETAIL,ALFRED,,,no
+2018-11-28,CHAIR_SPEECH,federalreserve.gov JSON,The Federal Reserve&#39;s Framework for Monitoring Financial Stability,Chairman Jerome H. Powell,no
+2018-11-28,GDP,ALFRED,,,no
+2018-12-03,CHAIR_SPEECH,federalreserve.gov JSON,Celebrating Excellence in Community Development,Chairman Jerome H. Powell,no
+2018-12-06,ADP,ALFRED,,,no
+2018-12-06,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks,Chairman Jerome H. Powell,no
+2018-12-07,NFP,ALFRED,,,no
+2018-12-11,PPI,ALFRED,,,no
+2018-12-12,CPI,ALFRED,,,no
+2018-12-14,RETAIL,ALFRED,,,no
+2018-12-19,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2018-12-21,GDP,ALFRED,,,no
+2019-01-03,ADP,ALFRED,,,no
+2019-01-04,NFP,ALFRED,,,no
+2019-01-11,CPI,ALFRED,,,no
+2019-01-15,PPI,ALFRED,,,no
+2019-01-30,ADP,ALFRED,,,no
+2019-01-30,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2019-02-01,NFP,ALFRED,,,no
+2019-02-06,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks,Chairman Jerome H. Powell,no
+2019-02-11,CPI,ALFRED,,,no
+2019-02-12,CHAIR_SPEECH,federalreserve.gov JSON,Encouraging Economic Development in High-Poverty Rural Communities,Chairman Jerome H. Powell,no
+2019-02-12,PPI,ALFRED,,,no
+2019-02-13,CPI,ALFRED,,,no
+2019-02-14,PPI,ALFRED,,,no
+2019-02-14,RETAIL,ALFRED,,,no
+2019-02-26,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chairman Jerome H. Powell,no
+2019-02-28,CHAIR_SPEECH,federalreserve.gov JSON,Recent Economic Developments and Longer-Term Challenges,Chair Jerome H. Powell,no
+2019-02-28,GDP,ALFRED,,,no
+2019-03-06,ADP,ALFRED,,,no
+2019-03-08,CHAIR_SPEECH,federalreserve.gov JSON,Monetary Policy: Normalization and the Road Ahead,Chair Jerome H. Powell,no
+2019-03-08,NFP,ALFRED,,,no
+2019-03-11,CHAIR_SPEECH,federalreserve.gov JSON,Brief Remarks,Chair Jerome H. Powell,no
+2019-03-11,RETAIL,ALFRED,,,no
+2019-03-12,CPI,ALFRED,,,no
+2019-03-13,PPI,ALFRED,,,no
+2019-03-20,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2019-03-28,GDP,ALFRED,,,no
+2019-04-01,RETAIL,ALFRED,,,no
+2019-04-03,ADP,ALFRED,,,no
+2019-04-05,NFP,ALFRED,,,no
+2019-04-10,CPI,ALFRED,,,no
+2019-04-11,PPI,ALFRED,,,no
+2019-04-18,RETAIL,ALFRED,,,no
+2019-04-26,GDP,ALFRED,,,no
+2019-05-01,ADP,ALFRED,,,no
+2019-05-01,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2019-05-03,NFP,ALFRED,,,no
+2019-05-09,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks,Chair Jerome H. Powell,no
+2019-05-09,PPI,ALFRED,,,no
+2019-05-10,CPI,ALFRED,,,no
+2019-05-15,RETAIL,ALFRED,,,no
+2019-05-20,CHAIR_SPEECH,federalreserve.gov JSON,Business Debt and Our Dynamic Financial System,Chair Jerome H. Powell,no
+2019-05-30,GDP,ALFRED,,,no
+2019-06-04,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2019-06-05,ADP,ALFRED,,,no
+2019-06-07,NFP,ALFRED,,,no
+2019-06-11,PPI,ALFRED,,,no
+2019-06-12,CPI,ALFRED,,,no
+2019-06-14,RETAIL,ALFRED,,,no
+2019-06-19,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2019-06-25,CHAIR_SPEECH,federalreserve.gov JSON,Economic Outlook and Monetary Policy Review,Chair Jerome H. Powell,no
+2019-06-27,GDP,ALFRED,,,no
+2019-07-03,ADP,ALFRED,,,no
+2019-07-05,NFP,ALFRED,,,no
+2019-07-09,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks (via prerecorded video),Chair Jerome H. Powell,no
+2019-07-10,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2019-07-11,CPI,ALFRED,,,no
+2019-07-12,PPI,ALFRED,,,no
+2019-07-16,CHAIR_SPEECH,federalreserve.gov JSON,Monetary Policy in the Post-Crisis Era,Chair Jerome H. Powell,no
+2019-07-16,RETAIL,ALFRED,,,no
+2019-07-26,GDP,ALFRED,,,no
+2019-07-31,ADP,ALFRED,,,no
+2019-07-31,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2019-08-02,NFP,ALFRED,,,no
+2019-08-09,PPI,ALFRED,,,no
+2019-08-13,CPI,ALFRED,,,no
+2019-08-15,RETAIL,ALFRED,,,no
+2019-08-23,CHAIR_SPEECH,federalreserve.gov JSON,Challenges for Monetary Policy,Chair Jerome H. Powell,no
+2019-08-29,GDP,ALFRED,,,no
+2019-09-05,ADP,ALFRED,,,no
+2019-09-06,NFP,ALFRED,,,no
+2019-09-11,PPI,ALFRED,,,no
+2019-09-12,CPI,ALFRED,,,no
+2019-09-13,RETAIL,ALFRED,,,no
+2019-09-18,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2019-09-26,GDP,ALFRED,,,no
+2019-10-02,ADP,ALFRED,,,no
+2019-10-04,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2019-10-04,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2019-10-04,NFP,ALFRED,,,no
+2019-10-07,CHAIR_SPEECH,federalreserve.gov JSON,Brief Remarks,Chair Jerome H. Powell,no
+2019-10-08,CHAIR_SPEECH,federalreserve.gov JSON,Data-Dependent Monetary Policy in an Evolving Economy,Chair Jerome H. Powell,no
+2019-10-08,PPI,ALFRED,,,no
+2019-10-09,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2019-10-10,CPI,ALFRED,,,no
+2019-10-16,RETAIL,ALFRED,,,no
+2019-10-30,ADP,ALFRED,,,no
+2019-10-30,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2019-10-30,GDP,ALFRED,,,no
+2019-11-01,NFP,ALFRED,,,no
+2019-11-13,CHAIR_TESTIMONY,federalreserve.gov JSON,The Economic Outlook,Chair Jerome H. Powell,no
+2019-11-13,CPI,ALFRED,,,no
+2019-11-14,PPI,ALFRED,,,no
+2019-11-15,RETAIL,ALFRED,,,no
+2019-11-25,CHAIR_SPEECH,federalreserve.gov JSON,Building on the Gains from the Long Expansion,Chair Jerome H. Powell,no
+2019-11-27,GDP,ALFRED,,,no
+2019-12-04,ADP,ALFRED,,,no
+2019-12-06,NFP,ALFRED,,,no
+2019-12-11,CPI,ALFRED,,,no
+2019-12-11,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2019-12-12,PPI,ALFRED,,,no
+2019-12-13,RETAIL,ALFRED,,,no
+2019-12-20,GDP,ALFRED,,,no
+2020-01-08,ADP,ALFRED,,,no
+2020-01-10,NFP,ALFRED,,,no
+2020-01-14,CPI,ALFRED,,,no
+2020-01-15,PPI,ALFRED,,,no
+2020-01-16,RETAIL,ALFRED,,,no
+2020-01-29,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-01-30,GDP,ALFRED,,,no
+2020-02-05,ADP,ALFRED,,,no
+2020-02-07,NFP,ALFRED,,,no
+2020-02-11,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2020-02-11,CPI,ALFRED,,,no
+2020-02-13,CPI,ALFRED,,,no
+2020-02-14,PPI,ALFRED,,,no
+2020-02-14,RETAIL,ALFRED,,,no
+2020-02-19,PPI,ALFRED,,,no
+2020-02-27,GDP,ALFRED,,,no
+2020-03-03,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-03-04,ADP,ALFRED,,,no
+2020-03-06,NFP,ALFRED,,,no
+2020-03-11,CPI,ALFRED,,,no
+2020-03-12,PPI,ALFRED,,,no
+2020-03-15,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-03-17,RETAIL,ALFRED,,,no
+2020-03-23,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-03-26,GDP,ALFRED,,,no
+2020-04-01,ADP,ALFRED,,,no
+2020-04-03,NFP,ALFRED,,,no
+2020-04-09,CHAIR_SPEECH,federalreserve.gov JSON,COVID-19 and the Economy,Chair Jerome H. Powell,no
+2020-04-09,PPI,ALFRED,,,no
+2020-04-10,CPI,ALFRED,,,no
+2020-04-15,RETAIL,ALFRED,,,no
+2020-04-29,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-04-29,GDP,ALFRED,,,no
+2020-05-06,ADP,ALFRED,,,no
+2020-05-08,NFP,ALFRED,,,no
+2020-05-11,NFP,ALFRED,,,no
+2020-05-12,CPI,ALFRED,,,no
+2020-05-13,CHAIR_SPEECH,federalreserve.gov JSON,Current Economic Issues,Chair Jerome H. Powell,no
+2020-05-13,PPI,ALFRED,,,no
+2020-05-15,RETAIL,ALFRED,,,no
+2020-05-19,CHAIR_TESTIMONY,federalreserve.gov JSON,Coronavirus and CARES Act,Chair Jerome H. Powell,no
+2020-05-21,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2020-05-28,GDP,ALFRED,,,no
+2020-06-03,ADP,ALFRED,,,no
+2020-06-05,NFP,ALFRED,,,no
+2020-06-10,CPI,ALFRED,,,no
+2020-06-10,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-06-11,PPI,ALFRED,,,no
+2020-06-16,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2020-06-16,RETAIL,ALFRED,,,no
+2020-06-19,CHAIR_SPEECH,federalreserve.gov JSON,Introductory Comments,Chair Jerome H. Powell,no
+2020-06-25,GDP,ALFRED,,,no
+2020-06-30,CHAIR_TESTIMONY,federalreserve.gov JSON,Coronavirus and CARES Act,Chair Jerome H. Powell,no
+2020-07-01,ADP,ALFRED,,,no
+2020-07-02,NFP,ALFRED,,,no
+2020-07-10,PPI,ALFRED,,,no
+2020-07-14,CPI,ALFRED,,,no
+2020-07-16,RETAIL,ALFRED,,,no
+2020-07-29,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-07-30,GDP,ALFRED,,,no
+2020-08-05,ADP,ALFRED,,,no
+2020-08-07,NFP,ALFRED,,,no
+2020-08-11,PPI,ALFRED,,,no
+2020-08-12,CPI,ALFRED,,,no
+2020-08-14,RETAIL,ALFRED,,,no
+2020-08-27,CHAIR_SPEECH,federalreserve.gov JSON,New Economic Challenges and the Fed&#39;s Monetary Policy Review,Chair Jerome H. Powell,no
+2020-08-27,GDP,ALFRED,,,no
+2020-09-02,ADP,ALFRED,,,no
+2020-09-04,NFP,ALFRED,,,no
+2020-09-10,PPI,ALFRED,,,no
+2020-09-11,CPI,ALFRED,,,no
+2020-09-16,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-09-16,GDP,ALFRED,,,no
+2020-09-16,RETAIL,ALFRED,,,no
+2020-09-22,CHAIR_TESTIMONY,federalreserve.gov JSON,"Coronavirus Aid, Relief, and Economic Security Act",Chair Jerome H. Powell,no
+2020-09-30,ADP,ALFRED,,,no
+2020-09-30,GDP,ALFRED,,,no
+2020-10-02,NFP,ALFRED,,,no
+2020-10-06,CHAIR_SPEECH,federalreserve.gov JSON,Recent Economic Developments and the Challenges Ahead,Chair Jerome H. Powell,no
+2020-10-13,CPI,ALFRED,,,no
+2020-10-14,PPI,ALFRED,,,no
+2020-10-16,RETAIL,ALFRED,,,no
+2020-10-29,GDP,ALFRED,,,no
+2020-11-03,GDP,ALFRED,,,no
+2020-11-04,ADP,ALFRED,,,no
+2020-11-05,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-11-06,NFP,ALFRED,,,no
+2020-11-12,CPI,ALFRED,,,no
+2020-11-13,PPI,ALFRED,,,no
+2020-11-17,RETAIL,ALFRED,,,no
+2020-11-25,GDP,ALFRED,,,no
+2020-12-01,CHAIR_TESTIMONY,federalreserve.gov JSON,"Coronavirus Aid, Relief, and Economic Security Act",Chair Jerome H. Powell,no
+2020-12-02,ADP,ALFRED,,,no
+2020-12-04,NFP,ALFRED,,,no
+2020-12-10,CPI,ALFRED,,,no
+2020-12-11,PPI,ALFRED,,,no
+2020-12-16,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2020-12-16,RETAIL,ALFRED,,,no
+2020-12-22,GDP,ALFRED,,,no
+2021-01-06,ADP,ALFRED,,,no
+2021-01-08,NFP,ALFRED,,,no
+2021-01-13,CPI,ALFRED,,,no
+2021-01-15,PPI,ALFRED,,,no
+2021-01-15,RETAIL,ALFRED,,,no
+2021-01-27,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2021-01-28,GDP,ALFRED,,,no
+2021-02-03,ADP,ALFRED,,,no
+2021-02-05,NFP,ALFRED,,,no
+2021-02-08,CPI,ALFRED,,,no
+2021-02-10,CHAIR_SPEECH,federalreserve.gov JSON,Getting Back to a Strong Labor Market,Chair Jerome H. Powell,no
+2021-02-10,CPI,ALFRED,,,no
+2021-02-12,PPI,ALFRED,,,no
+2021-02-17,PPI,ALFRED,,,no
+2021-02-17,RETAIL,ALFRED,,,no
+2021-02-23,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2021-02-25,GDP,ALFRED,,,no
+2021-03-03,ADP,ALFRED,,,no
+2021-03-05,NFP,ALFRED,,,no
+2021-03-10,CPI,ALFRED,,,no
+2021-03-12,PPI,ALFRED,,,no
+2021-03-16,RETAIL,ALFRED,,,no
+2021-03-17,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2021-03-18,CHAIR_SPEECH,federalreserve.gov JSON,Closing Remarks,Chair Jerome H. Powell,no
+2021-03-23,CHAIR_TESTIMONY,federalreserve.gov JSON,"Coronavirus Aid, Relief, and Economic Security Act",Chair Jerome H. Powell,no
+2021-03-25,GDP,ALFRED,,,no
+2021-03-31,ADP,ALFRED,,,no
+2021-04-02,NFP,ALFRED,,,no
+2021-04-09,PPI,ALFRED,,,no
+2021-04-13,CPI,ALFRED,,,no
+2021-04-15,RETAIL,ALFRED,,,no
+2021-04-26,RETAIL,ALFRED,,,no
+2021-04-28,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2021-04-29,GDP,ALFRED,,,no
+2021-05-03,CHAIR_SPEECH,federalreserve.gov JSON,Community Development,Chair Jerome H. Powell,no
+2021-05-05,ADP,ALFRED,,,no
+2021-05-07,NFP,ALFRED,,,no
+2021-05-12,CPI,ALFRED,,,no
+2021-05-13,PPI,ALFRED,,,no
+2021-05-14,RETAIL,ALFRED,,,no
+2021-05-27,GDP,ALFRED,,,no
+2021-06-03,ADP,ALFRED,,,no
+2021-06-04,NFP,ALFRED,,,no
+2021-06-10,CPI,ALFRED,,,no
+2021-06-15,PPI,ALFRED,,,no
+2021-06-15,RETAIL,ALFRED,,,no
+2021-06-16,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2021-06-22,CHAIR_TESTIMONY,federalreserve.gov JSON,The Federal Reserve&#39;s Response to the Coronavirus Pandemic,Chair Jerome H. Powell,no
+2021-06-24,GDP,ALFRED,,,no
+2021-06-30,ADP,ALFRED,,,no
+2021-07-02,NFP,ALFRED,,,no
+2021-07-13,CPI,ALFRED,,,no
+2021-07-14,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2021-07-14,PPI,ALFRED,,,no
+2021-07-16,RETAIL,ALFRED,,,no
+2021-07-28,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2021-07-29,GDP,ALFRED,,,no
+2021-08-04,ADP,ALFRED,,,no
+2021-08-06,GDP,ALFRED,,,no
+2021-08-06,NFP,ALFRED,,,no
+2021-08-11,CPI,ALFRED,,,no
+2021-08-12,PPI,ALFRED,,,no
+2021-08-17,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks ,Chair Jerome H. Powell,no
+2021-08-17,RETAIL,ALFRED,,,no
+2021-08-20,GDP,ALFRED,,,no
+2021-08-26,GDP,ALFRED,,,no
+2021-08-27,CHAIR_SPEECH,federalreserve.gov JSON,Monetary Policy in the Time of COVID,Chair Jerome H. Powell,no
+2021-09-01,ADP,ALFRED,,,no
+2021-09-03,NFP,ALFRED,,,no
+2021-09-10,PPI,ALFRED,,,no
+2021-09-14,CPI,ALFRED,,,no
+2021-09-16,RETAIL,ALFRED,,,no
+2021-09-22,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2021-09-24,CHAIR_SPEECH,federalreserve.gov JSON,Introductory Remarks,Chair Jerome H. Powell,no
+2021-09-24,GDP,ALFRED,,,no
+2021-09-28,CHAIR_TESTIMONY,federalreserve.gov JSON,Coronavirus and CARES Act,Chair Jerome H. Powell,no
+2021-09-30,GDP,ALFRED,,,no
+2021-10-06,ADP,ALFRED,,,no
+2021-10-08,NFP,ALFRED,,,no
+2021-10-13,CPI,ALFRED,,,no
+2021-10-14,PPI,ALFRED,,,no
+2021-10-15,RETAIL,ALFRED,,,no
+2021-10-28,GDP,ALFRED,,,no
+2021-10-29,GDP,ALFRED,,,no
+2021-11-03,ADP,ALFRED,,,no
+2021-11-03,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2021-11-05,NFP,ALFRED,,,no
+2021-11-08,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2021-11-09,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2021-11-09,PPI,ALFRED,,,no
+2021-11-10,CPI,ALFRED,,,no
+2021-11-16,RETAIL,ALFRED,,,no
+2021-11-24,GDP,ALFRED,,,no
+2021-11-29,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2021-11-30,CHAIR_TESTIMONY,federalreserve.gov JSON,Coronavirus and CARES Act,Chair Jerome H. Powell,no
+2021-12-01,ADP,ALFRED,,,no
+2021-12-03,NFP,ALFRED,,,no
+2021-12-10,CPI,ALFRED,,,no
+2021-12-14,PPI,ALFRED,,,no
+2021-12-15,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2021-12-15,RETAIL,ALFRED,,,no
+2021-12-22,GDP,ALFRED,,,no
+2022-01-05,ADP,ALFRED,,,no
+2022-01-07,NFP,ALFRED,,,no
+2022-01-11,CHAIR_TESTIMONY,federalreserve.gov JSON,Nomination hearing,Chair Jerome H. Powell,no
+2022-01-12,CPI,ALFRED,,,no
+2022-01-13,PPI,ALFRED,,,no
+2022-01-14,RETAIL,ALFRED,,,no
+2022-01-26,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2022-01-27,GDP,ALFRED,,,no
+2022-02-02,ADP,ALFRED,,,no
+2022-02-04,NFP,ALFRED,,,no
+2022-02-08,CPI,ALFRED,,,no
+2022-02-10,CPI,ALFRED,,,no
+2022-02-11,PPI,ALFRED,,,no
+2022-02-15,PPI,ALFRED,,,no
+2022-02-16,RETAIL,ALFRED,,,no
+2022-02-24,GDP,ALFRED,,,no
+2022-03-02,ADP,ALFRED,,,no
+2022-03-02,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Pro Tempore Jerome H. Powell ,no
+2022-03-04,NFP,ALFRED,,,no
+2022-03-10,CPI,ALFRED,,,no
+2022-03-15,PPI,ALFRED,,,no
+2022-03-16,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2022-03-16,RETAIL,ALFRED,,,no
+2022-03-21,CHAIR_SPEECH,federalreserve.gov JSON,Restoring Price Stability,Chair Pro Tempore Jerome H. Powell,no
+2022-03-30,ADP,ALFRED,,,no
+2022-03-30,GDP,ALFRED,,,no
+2022-04-01,NFP,ALFRED,,,no
+2022-04-12,CPI,ALFRED,,,no
+2022-04-13,PPI,ALFRED,,,no
+2022-04-14,RETAIL,ALFRED,,,no
+2022-04-25,RETAIL,ALFRED,,,no
+2022-04-28,GDP,ALFRED,,,no
+2022-05-04,ADP,ALFRED,,,no
+2022-05-04,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2022-05-06,NFP,ALFRED,,,no
+2022-05-11,CPI,ALFRED,,,no
+2022-05-12,PPI,ALFRED,,,no
+2022-05-17,RETAIL,ALFRED,,,no
+2022-05-24,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks,Chair Jerome H. Powell,no
+2022-05-26,GDP,ALFRED,,,no
+2022-06-02,ADP,ALFRED,,,no
+2022-06-03,NFP,ALFRED,,,no
+2022-06-10,CPI,ALFRED,,,no
+2022-06-14,PPI,ALFRED,,,no
+2022-06-15,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2022-06-15,RETAIL,ALFRED,,,no
+2022-06-17,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks,Chair Jerome H. Powell,no
+2022-06-22,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2022-06-29,GDP,ALFRED,,,no
+2022-07-08,NFP,ALFRED,,,no
+2022-07-13,CPI,ALFRED,,,no
+2022-07-14,PPI,ALFRED,,,no
+2022-07-15,RETAIL,ALFRED,,,no
+2022-07-27,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2022-07-28,GDP,ALFRED,,,no
+2022-08-05,NFP,ALFRED,,,no
+2022-08-10,CPI,ALFRED,,,no
+2022-08-11,PPI,ALFRED,,,no
+2022-08-17,RETAIL,ALFRED,,,no
+2022-08-25,GDP,ALFRED,,,no
+2022-08-26,CHAIR_SPEECH,federalreserve.gov JSON,Monetary Policy and Price Stability,Chair Jerome H. Powell,no
+2022-08-31,ADP,ALFRED,,,no
+2022-09-02,NFP,ALFRED,,,no
+2022-09-13,CPI,ALFRED,,,no
+2022-09-14,PPI,ALFRED,,,no
+2022-09-15,RETAIL,ALFRED,,,no
+2022-09-21,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2022-09-28,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks,Chair Jerome H. Powell,no
+2022-09-29,GDP,ALFRED,,,no
+2022-10-05,ADP,ALFRED,,,no
+2022-10-06,GDP,ALFRED,,,no
+2022-10-07,NFP,ALFRED,,,no
+2022-10-12,PPI,ALFRED,,,no
+2022-10-13,CPI,ALFRED,,,no
+2022-10-14,RETAIL,ALFRED,,,no
+2022-10-27,GDP,ALFRED,,,no
+2022-11-02,ADP,ALFRED,,,no
+2022-11-02,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2022-11-04,NFP,ALFRED,,,no
+2022-11-10,CPI,ALFRED,,,no
+2022-11-15,PPI,ALFRED,,,no
+2022-11-16,RETAIL,ALFRED,,,no
+2022-11-30,ADP,ALFRED,,,no
+2022-11-30,CHAIR_SPEECH,federalreserve.gov JSON,Inflation and the Labor Market,Chair Jerome H. Powell,no
+2022-11-30,GDP,ALFRED,,,no
+2022-12-02,NFP,ALFRED,,,no
+2022-12-09,PPI,ALFRED,,,no
+2022-12-13,CPI,ALFRED,,,no
+2022-12-14,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2022-12-15,RETAIL,ALFRED,,,no
+2022-12-22,GDP,ALFRED,,,no
+2023-01-05,ADP,ALFRED,,,no
+2023-01-06,NFP,ALFRED,,,no
+2023-01-10,CHAIR_SPEECH,federalreserve.gov JSON,Panel on &quot;Central Bank Independence and the Mandate—Evolving Views&quot;,Chair Jerome H. Powell,no
+2023-01-12,CPI,ALFRED,,,no
+2023-01-18,PPI,ALFRED,,,no
+2023-01-18,RETAIL,ALFRED,,,no
+2023-01-26,GDP,ALFRED,,,no
+2023-02-01,ADP,ALFRED,,,no
+2023-02-01,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2023-02-03,NFP,ALFRED,,,no
+2023-02-10,CPI,ALFRED,,,no
+2023-02-14,CPI,ALFRED,,,no
+2023-02-14,PPI,ALFRED,,,no
+2023-02-15,RETAIL,ALFRED,,,no
+2023-02-16,PPI,ALFRED,,,no
+2023-02-23,GDP,ALFRED,,,no
+2023-03-07,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2023-03-08,ADP,ALFRED,,,no
+2023-03-10,NFP,ALFRED,,,no
+2023-03-14,CPI,ALFRED,,,no
+2023-03-15,PPI,ALFRED,,,no
+2023-03-15,RETAIL,ALFRED,,,no
+2023-03-22,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2023-03-30,GDP,ALFRED,,,no
+2023-04-05,ADP,ALFRED,,,no
+2023-04-07,NFP,ALFRED,,,no
+2023-04-12,CPI,ALFRED,,,no
+2023-04-13,PPI,ALFRED,,,no
+2023-04-14,RETAIL,ALFRED,,,no
+2023-04-24,RETAIL,ALFRED,,,no
+2023-04-27,GDP,ALFRED,,,no
+2023-05-03,ADP,ALFRED,,,no
+2023-05-03,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2023-05-05,NFP,ALFRED,,,no
+2023-05-10,CPI,ALFRED,,,no
+2023-05-11,PPI,ALFRED,,,no
+2023-05-16,RETAIL,ALFRED,,,no
+2023-05-25,GDP,ALFRED,,,no
+2023-06-01,ADP,ALFRED,,,no
+2023-06-02,NFP,ALFRED,,,no
+2023-06-13,CPI,ALFRED,,,no
+2023-06-14,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2023-06-14,PPI,ALFRED,,,no
+2023-06-15,RETAIL,ALFRED,,,no
+2023-06-21,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2023-06-29,CHAIR_SPEECH,federalreserve.gov JSON,Financial Stability and Economic Developments,Chair Jerome H. Powell,no
+2023-06-29,GDP,ALFRED,,,no
+2023-07-06,ADP,ALFRED,,,no
+2023-07-07,NFP,ALFRED,,,no
+2023-07-12,CPI,ALFRED,,,no
+2023-07-13,PPI,ALFRED,,,no
+2023-07-18,RETAIL,ALFRED,,,no
+2023-07-26,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2023-07-27,GDP,ALFRED,,,no
+2023-08-02,ADP,ALFRED,,,no
+2023-08-04,NFP,ALFRED,,,no
+2023-08-10,CPI,ALFRED,,,no
+2023-08-11,PPI,ALFRED,,,no
+2023-08-15,RETAIL,ALFRED,,,no
+2023-08-25,CHAIR_SPEECH,federalreserve.gov JSON,Inflation:  Progress and the Path Ahead,Chair Jerome H. Powell,no
+2023-08-30,ADP,ALFRED,,,no
+2023-08-30,GDP,ALFRED,,,no
+2023-09-01,NFP,ALFRED,,,no
+2023-09-13,CPI,ALFRED,,,no
+2023-09-14,PPI,ALFRED,,,no
+2023-09-14,RETAIL,ALFRED,,,no
+2023-09-20,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2023-09-28,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks,Chair Jerome H. Powell,no
+2023-09-28,GDP,ALFRED,,,no
+2023-10-04,ADP,ALFRED,,,no
+2023-10-06,NFP,ALFRED,,,no
+2023-10-11,PPI,ALFRED,,,no
+2023-10-12,CPI,ALFRED,,,no
+2023-10-17,RETAIL,ALFRED,,,no
+2023-10-19,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2023-10-25,CHAIR_SPEECH,federalreserve.gov JSON,Introductory Remarks,Chair Jerome H. Powell,no
+2023-10-26,GDP,ALFRED,,,no
+2023-11-01,ADP,ALFRED,,,no
+2023-11-01,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2023-11-03,NFP,ALFRED,,,no
+2023-11-08,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2023-11-09,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2023-11-14,CPI,ALFRED,,,no
+2023-11-15,PPI,ALFRED,,,no
+2023-11-15,RETAIL,ALFRED,,,no
+2023-11-17,GDP,ALFRED,,,no
+2023-11-29,GDP,ALFRED,,,no
+2023-12-01,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2023-12-06,ADP,ALFRED,,,no
+2023-12-08,NFP,ALFRED,,,no
+2023-12-12,CPI,ALFRED,,,no
+2023-12-13,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2023-12-13,PPI,ALFRED,,,no
+2023-12-14,RETAIL,ALFRED,,,no
+2023-12-21,GDP,ALFRED,,,no
+2024-01-04,ADP,ALFRED,,,no
+2024-01-05,NFP,ALFRED,,,no
+2024-01-10,NFP,ALFRED,,,no
+2024-01-11,CPI,ALFRED,,,no
+2024-01-12,PPI,ALFRED,,,no
+2024-01-17,RETAIL,ALFRED,,,no
+2024-01-25,GDP,ALFRED,,,no
+2024-01-31,ADP,ALFRED,,,no
+2024-01-31,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2024-02-02,NFP,ALFRED,,,no
+2024-02-09,CPI,ALFRED,,,no
+2024-02-13,CPI,ALFRED,,,no
+2024-02-14,PPI,ALFRED,,,no
+2024-02-15,RETAIL,ALFRED,,,no
+2024-02-16,PPI,ALFRED,,,no
+2024-02-28,GDP,ALFRED,,,no
+2024-03-06,ADP,ALFRED,,,no
+2024-03-06,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2024-03-08,NFP,ALFRED,,,no
+2024-03-12,CPI,ALFRED,,,no
+2024-03-14,PPI,ALFRED,,,no
+2024-03-14,RETAIL,ALFRED,,,no
+2024-03-20,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2024-03-28,GDP,ALFRED,,,no
+2024-04-03,ADP,ALFRED,,,no
+2024-04-03,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2024-04-05,NFP,ALFRED,,,no
+2024-04-10,CPI,ALFRED,,,no
+2024-04-11,PPI,ALFRED,,,no
+2024-04-15,RETAIL,ALFRED,,,no
+2024-04-23,RETAIL,ALFRED,,,no
+2024-04-25,GDP,ALFRED,,,no
+2024-05-01,ADP,ALFRED,,,no
+2024-05-01,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2024-05-03,NFP,ALFRED,,,no
+2024-05-14,PPI,ALFRED,,,no
+2024-05-15,CPI,ALFRED,,,no
+2024-05-15,RETAIL,ALFRED,,,no
+2024-05-19,CHAIR_SPEECH,federalreserve.gov JSON,Georgetown University Law Center Commencement Address,Chair Jerome H. Powell,no
+2024-05-30,GDP,ALFRED,,,no
+2024-06-05,ADP,ALFRED,,,no
+2024-06-07,NFP,ALFRED,,,no
+2024-06-12,CPI,ALFRED,,,no
+2024-06-12,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2024-06-13,PPI,ALFRED,,,no
+2024-06-18,RETAIL,ALFRED,,,no
+2024-06-27,GDP,ALFRED,,,no
+2024-07-03,ADP,ALFRED,,,no
+2024-07-05,NFP,ALFRED,,,no
+2024-07-09,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2024-07-11,CPI,ALFRED,,,no
+2024-07-12,PPI,ALFRED,,,no
+2024-07-16,RETAIL,ALFRED,,,no
+2024-07-25,GDP,ALFRED,,,no
+2024-07-31,ADP,ALFRED,,,no
+2024-07-31,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2024-08-02,NFP,ALFRED,,,no
+2024-08-13,PPI,ALFRED,,,no
+2024-08-14,CPI,ALFRED,,,no
+2024-08-15,RETAIL,ALFRED,,,no
+2024-08-21,NFP,ALFRED,,,no
+2024-08-23,CHAIR_SPEECH,federalreserve.gov JSON,Review and Outlook,Chair Jerome H. Powell,no
+2024-08-29,GDP,ALFRED,,,no
+2024-09-05,ADP,ALFRED,,,no
+2024-09-06,NFP,ALFRED,,,no
+2024-09-11,CPI,ALFRED,,,no
+2024-09-12,PPI,ALFRED,,,no
+2024-09-17,RETAIL,ALFRED,,,no
+2024-09-18,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2024-09-26,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2024-09-26,GDP,ALFRED,,,no
+2024-09-30,CHAIR_SPEECH,federalreserve.gov JSON,Economic Outlook,Chair Jerome H. Powell,no
+2024-10-02,ADP,ALFRED,,,no
+2024-10-02,GDP,ALFRED,,,no
+2024-10-04,NFP,ALFRED,,,no
+2024-10-10,CPI,ALFRED,,,no
+2024-10-11,PPI,ALFRED,,,no
+2024-10-17,RETAIL,ALFRED,,,no
+2024-10-30,ADP,ALFRED,,,no
+2024-10-30,GDP,ALFRED,,,no
+2024-11-01,NFP,ALFRED,,,no
+2024-11-07,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2024-11-13,CPI,ALFRED,,,no
+2024-11-14,CHAIR_SPEECH,federalreserve.gov JSON,Economic Outlook,Chair Jerome H. Powell,no
+2024-11-14,PPI,ALFRED,,,no
+2024-11-15,RETAIL,ALFRED,,,no
+2024-11-27,GDP,ALFRED,,,no
+2024-12-04,ADP,ALFRED,,,no
+2024-12-06,NFP,ALFRED,,,no
+2024-12-11,CPI,ALFRED,,,no
+2024-12-12,PPI,ALFRED,,,no
+2024-12-17,RETAIL,ALFRED,,,no
+2024-12-18,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2024-12-19,GDP,ALFRED,,,no
+2025-01-08,ADP,ALFRED,,,no
+2025-01-10,NFP,ALFRED,,,no
+2025-01-14,PPI,ALFRED,,,no
+2025-01-15,CPI,ALFRED,,,no
+2025-01-16,RETAIL,ALFRED,,,no
+2025-01-29,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2025-01-30,GDP,ALFRED,,,no
+2025-02-05,ADP,ALFRED,,,no
+2025-02-07,NFP,ALFRED,,,no
+2025-02-11,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2025-02-12,CPI,ALFRED,,,no
+2025-02-13,PPI,ALFRED,,,no
+2025-02-14,RETAIL,ALFRED,,,no
+2025-02-27,GDP,ALFRED,,,no
+2025-03-05,ADP,ALFRED,,,no
+2025-03-07,CHAIR_SPEECH,federalreserve.gov JSON,Economic Outlook,Chair Jerome H. Powell,no
+2025-03-07,NFP,ALFRED,,,no
+2025-03-12,CPI,ALFRED,,,no
+2025-03-13,PPI,ALFRED,,,no
+2025-03-17,RETAIL,ALFRED,,,no
+2025-03-19,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2025-03-27,GDP,ALFRED,,,no
+2025-04-02,ADP,ALFRED,,,no
+2025-04-04,CHAIR_SPEECH,federalreserve.gov JSON,Economic Outlook,Chair Jerome H. Powell,no
+2025-04-04,NFP,ALFRED,,,no
+2025-04-10,CPI,ALFRED,,,no
+2025-04-11,PPI,ALFRED,,,no
+2025-04-16,CHAIR_SPEECH,federalreserve.gov JSON,Economic Outlook,Chair Jerome H. Powell,no
+2025-04-16,RETAIL,ALFRED,,,no
+2025-04-25,RETAIL,ALFRED,,,no
+2025-04-30,ADP,ALFRED,,,no
+2025-04-30,GDP,ALFRED,,,no
+2025-05-02,NFP,ALFRED,,,no
+2025-05-07,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2025-05-13,CPI,ALFRED,,,no
+2025-05-15,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2025-05-15,PPI,ALFRED,,,no
+2025-05-15,RETAIL,ALFRED,,,no
+2025-05-25,CHAIR_SPEECH,federalreserve.gov JSON,Baccalaureate Remarks,Chair Jerome H. Powell,no
+2025-05-29,GDP,ALFRED,,,no
+2025-06-02,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2025-06-04,ADP,ALFRED,,,no
+2025-06-06,NFP,ALFRED,,,no
+2025-06-11,CPI,ALFRED,,,no
+2025-06-12,PPI,ALFRED,,,no
+2025-06-17,RETAIL,ALFRED,,,no
+2025-06-18,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2025-06-24,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chair Jerome H. Powell,no
+2025-06-26,GDP,ALFRED,,,no
+2025-07-02,ADP,ALFRED,,,no
+2025-07-03,NFP,ALFRED,,,no
+2025-07-15,CPI,ALFRED,,,no
+2025-07-16,PPI,ALFRED,,,no
+2025-07-17,RETAIL,ALFRED,,,no
+2025-07-22,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2025-07-30,ADP,ALFRED,,,no
+2025-07-30,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2025-07-30,GDP,ALFRED,,,no
+2025-08-01,NFP,ALFRED,,,no
+2025-08-12,CPI,ALFRED,,,no
+2025-08-14,PPI,ALFRED,,,no
+2025-08-15,RETAIL,ALFRED,,,no
+2025-08-22,CHAIR_SPEECH,federalreserve.gov JSON,Monetary Policy and the Fed’s Framework Review,Chair Jerome H. Powell,no
+2025-08-28,GDP,ALFRED,,,no
+2025-09-04,ADP,ALFRED,,,no
+2025-09-05,NFP,ALFRED,,,no
+2025-09-10,PPI,ALFRED,,,no
+2025-09-11,CPI,ALFRED,,,no
+2025-09-16,RETAIL,ALFRED,,,no
+2025-09-17,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2025-09-23,CHAIR_SPEECH,federalreserve.gov JSON,Economic Outlook,Chair Jerome H. Powell,no
+2025-09-25,GDP,ALFRED,,,no
+2025-10-01,ADP,ALFRED,,,no
+2025-10-09,CHAIR_SPEECH,federalreserve.gov JSON,Welcoming Remarks,Chair Jerome H. Powell,no
+2025-10-14,CHAIR_SPEECH,federalreserve.gov JSON,Understanding the Fed’s Balance Sheet,Chair Jerome H. Powell,no
+2025-10-24,CPI,ALFRED,,,no
+2025-10-29,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2025-11-05,ADP,ALFRED,,,no
+2025-11-20,NFP,ALFRED,,,no
+2025-11-25,PPI,ALFRED,,,no
+2025-11-25,RETAIL,ALFRED,,,no
+2025-12-01,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chair Jerome H. Powell,no
+2025-12-03,ADP,ALFRED,,,no
+2025-12-10,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2025-12-16,NFP,ALFRED,,,no
+2025-12-16,RETAIL,ALFRED,,,no
+2025-12-18,CPI,ALFRED,,,no
+2025-12-23,GDP,ALFRED,,,no
+2026-01-07,ADP,ALFRED,,,no
+2026-01-09,NFP,ALFRED,,,no
+2026-01-11,CHAIR_SPEECH,federalreserve.gov JSON,Statement from Federal Reserve Chair Jerome H. Powell,Chair Jerome H. Powell,no
+2026-01-13,CPI,ALFRED,,,no
+2026-01-14,PPI,ALFRED,,,no
+2026-01-14,RETAIL,ALFRED,,,no
+2026-01-22,GDP,ALFRED,,,no
+2026-01-28,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2026-01-30,PPI,ALFRED,,,no
+2026-02-04,ADP,ALFRED,,,no
+2026-02-10,RETAIL,ALFRED,,,no
+2026-02-11,NFP,ALFRED,,,no
+2026-02-13,CPI,ALFRED,,,no
+2026-02-20,GDP,ALFRED,,,no
+2026-02-27,PPI,ALFRED,,,no
+2026-03-04,ADP,ALFRED,,,no
+2026-03-06,NFP,ALFRED,,,no
+2026-03-06,RETAIL,ALFRED,,,no
+2026-03-11,CPI,ALFRED,,,no
+2026-03-13,GDP,ALFRED,,,no
+2026-03-18,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2026-03-18,PPI,ALFRED,,,no
+2026-03-21,CHAIR_SPEECH,federalreserve.gov JSON,Acceptance Remarks,Chair Jerome H. Powell,no
+2026-04-01,ADP,ALFRED,,,no
+2026-04-01,RETAIL,ALFRED,,,no
+2026-04-03,NFP,ALFRED,,,no
+2026-04-09,GDP,ALFRED,,,no
+2026-04-10,CPI,ALFRED,,,no
+2026-04-14,PPI,ALFRED,,,no
+2026-04-21,RETAIL,ALFRED,,,no
+2026-04-29,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2026-04-30,GDP,ALFRED,,,no
+2026-05-06,ADP,ALFRED,,,no
+2026-05-08,NFP,ALFRED,,,no
+2026-05-12,CPI,ALFRED,,,no
+2026-05-13,PPI,ALFRED,,,no
+2026-05-14,RETAIL,ALFRED,,,no
+2026-05-28,GDP,ALFRED,,,no
+2026-06-03,ADP,ALFRED,,,no
+2026-06-05,NFP,ALFRED,,,no
+2026-06-10,CPI,ALFRED,,,no
+2026-06-11,PPI,ALFRED,,,no
+2026-06-17,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2026-06-17,RETAIL,ALFRED,,,no
+2026-06-25,GDP,ALFRED,,,no
+2026-07-01,ADP,ALFRED,,,no
+2026-07-02,NFP,ALFRED,,,no
+2026-07-14,CHAIR_TESTIMONY,federalreserve.gov JSON,Semiannual Monetary Policy Report to the Congress,Chairman Kevin Warsh,no
+2026-07-14,CPI,ALFRED,,,no
+2026-07-15,PPI,ALFRED,,,no
+2026-07-16,RETAIL,ALFRED,,,no
+2026-07-29,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2026-07-30,GDP,ALFRED,,,no
+2026-08-05,ADP,ALFRED,,,no
+2026-08-07,NFP,ALFRED,,,no
+2026-08-12,CPI,ALFRED,,,no
+2026-08-13,PPI,ALFRED,,,no
+2026-08-14,RETAIL,ALFRED,,,no
+2026-08-26,GDP,ALFRED,,,no
+2026-08-28,CHAIR_SPEECH,federalreserve.gov JSON,In Our Time,Chairman Kevin Warsh,no
+2026-09-02,ADP,ALFRED,,,no
+2026-09-04,NFP,ALFRED,,,no
+2026-09-10,PPI,ALFRED,,,no
+2026-09-11,CPI,ALFRED,,,no
+2026-09-16,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2026-09-16,RETAIL,ALFRED,,,no
+2026-09-28,RETAIL,ALFRED,,,no
+2026-09-30,ADP,ALFRED,,,no
+2026-09-30,GDP,ALFRED,,,no
+2026-10-02,NFP,ALFRED,,,no
+2026-10-14,CPI,ALFRED,,,no
+2026-10-15,PPI,ALFRED,,,no
+2026-10-15,RETAIL,ALFRED,,,no
+2026-10-28,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2026-10-29,GDP,ALFRED,,,no
+2026-11-04,ADP,ALFRED,,,no
+2026-11-06,NFP,ALFRED,,,no
+2026-11-10,CPI,ALFRED,,,no
+2026-11-13,PPI,ALFRED,,,no
+2026-11-16,CHAIR_SPEECH,federalreserve.gov JSON,Opening Remarks,Chairman Kevin Warsh,no
+2026-11-17,RETAIL,ALFRED,,,no
+2026-11-25,GDP,ALFRED,,,no
+2026-12-02,ADP,ALFRED,,,no
+2026-12-04,NFP,ALFRED,,,no
+2026-12-09,FOMC,Fed calendar (incl. unscheduled 2020),,,no
+2026-12-10,CPI,ALFRED,,,no
+2026-12-15,PPI,ALFRED,,,no
+2026-12-16,RETAIL,ALFRED,,,no
+2026-12-23,GDP,ALFRED,,,no
+2026-12-30,FOMC_MINUTES,"federalreserve.gov calendar JSON (FOMC Minutes, meeting of Dec 8-9)",FOMC Minutes,,no
+2027-01-06,ADP,adpemploymentreport.com calendar,,,no
+2027-01-08,NFP,BLS release schedule (Census 2027 principal indicators PDF),,,no
+2027-01-13,CPI,BLS CPI release schedule,,,no
+2027-01-14,PPI,BLS PPI release schedule,,,no
+2027-01-15,RETAIL,Census advance monthly retail sales schedule,,,no
+2027-01-27,FOMC,Fed revised tentative 2027 FOMC schedule (Nov 12 2026),FOMC decision,,no (tentative until confirmed at prior meeting)
+2027-01-28,GDP,BEA release schedule 2027 (GDP advance Q4 2026),,,no
+2027-02-03,ADP,adpemploymentreport.com calendar,,,no
+2027-02-05,NFP,BLS release schedule (Census 2027 principal indicators PDF),,,no
+2027-02-11,CPI,BLS CPI release schedule,,,no
+2027-02-12,PPI,BLS PPI release schedule,,,no
+2027-02-17,RETAIL,Census advance monthly retail sales schedule,,,no
+2027-02-17,FOMC_MINUTES,3 weeks after Jan 27 2027 FOMC decision (Fed rule),FOMC Minutes,,yes
+2027-02-24,CHAIR_TESTIMONY,financecalendar.com (expected; not yet on Fed calendar),Semiannual Monetary Policy Report to the Congress (expected),Chairman Kevin Warsh,yes
+2027-02-25,GDP,BEA release schedule 2027 (GDP second Q4 2026),,,no
+2027-03-03,ADP,adpemploymentreport.com calendar,,,no
+2027-03-05,NFP,BLS release schedule (Census 2027 principal indicators PDF),,,no
+2027-03-10,CPI,BLS CPI release schedule,,,no
+2027-03-12,PPI,BLS PPI release schedule,,,no
+2027-03-16,RETAIL,Census advance monthly retail sales schedule,,,no
+2027-03-17,FOMC,Fed revised tentative 2027 FOMC schedule (Nov 12 2026),FOMC decision,,no (tentative until confirmed at prior meeting)
+2027-03-31,ADP,adpemploymentreport.com calendar,,,no
+2027-03-31,GDP,BEA release schedule 2027 (GDP third Q4 2026),,,no
+2027-04-02,NFP,BLS release schedule (Census 2027 principal indicators PDF),,,no
+2027-04-07,FOMC_MINUTES,3 weeks after Mar 17 2027 FOMC decision (Fed rule),FOMC Minutes,,yes
+2027-04-13,CPI,BLS CPI release schedule,,,no
+2027-04-14,PPI,BLS PPI release schedule,,,no
+2027-04-16,RETAIL,Census advance monthly retail sales schedule,,,no
+2027-04-28,FOMC,Fed revised tentative 2027 FOMC schedule (Nov 12 2026),FOMC decision,,no (tentative until confirmed at prior meeting)
+2027-04-29,GDP,BEA release schedule 2027 (GDP advance Q1 2027),,,no
+2027-05-05,ADP,adpemploymentreport.com calendar,,,no
+2027-05-07,NFP,BLS release schedule (Census 2027 principal indicators PDF),,,no
+2027-05-12,CPI,BLS CPI release schedule,,,no
+2027-05-13,PPI,BLS PPI release schedule,,,no
+2027-05-14,RETAIL,Census advance monthly retail sales schedule,,,no
+2027-05-19,FOMC_MINUTES,3 weeks after Apr 28 2027 FOMC decision (Fed rule),FOMC Minutes,,yes
+2027-05-27,GDP,BEA release schedule 2027 (GDP second Q1 2027),,,no
+2027-06-03,ADP,adpemploymentreport.com calendar,,,no
+2027-06-04,NFP,BLS release schedule (Census 2027 principal indicators PDF),,,no
+2027-06-09,FOMC,Fed revised tentative 2027 FOMC schedule (Nov 12 2026),FOMC decision,,no (tentative until confirmed at prior meeting)
+2027-06-10,CPI,BLS CPI release schedule,,,no
+2027-06-11,PPI,BLS PPI release schedule,,,no
+2027-06-16,RETAIL,Census advance monthly retail sales schedule,,,no
+2027-06-25,GDP,BEA release schedule 2027 (GDP third Q1 2027),,,no
+2027-06-30,ADP,adpemploymentreport.com calendar,,,no
+2027-06-30,FOMC_MINUTES,3 weeks after Jun 9 2027 FOMC decision (Fed rule),FOMC Minutes,,yes

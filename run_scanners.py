@@ -70,7 +70,7 @@ def title_priority_tags(name: str, text: str) -> tuple[str, str, str]:
     def clip(title: str) -> str:
         return title if len(title) <= 180 else title[:177] + "..."
 
-    if first.startswith("GOLD 20-DAY:") or first.startswith("5-DAY BREAKOUT:"):
+    if first.startswith(("GOLD 20-DAY:", "5-DAY BREAKOUT:", "BINGO ")):
         tag = "chart_with_downwards_trend" if "SHORT" in first else "chart_with_upwards_trend"
         return clip(first), "high", tag
     if first.startswith("NEW SETUP:") and len(parts) >= 3:

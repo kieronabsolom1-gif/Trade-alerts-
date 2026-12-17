@@ -60,7 +60,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           shopt -s nullglob
-          files=(scanners/*/*.json)
+          files=(scanners/*/*.json scanners/*/*.txt)
           if [ ${#files[@]} -eq 0 ]; then
             echo "No scanner state files. Skipping commit."
             exit 0
