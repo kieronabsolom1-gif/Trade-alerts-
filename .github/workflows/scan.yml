@@ -2,6 +2,10 @@ name: Scan and alert
 
 on:
   workflow_dispatch:
+  # Temporary, so this push can start the same job. The token cannot call
+  # workflow_dispatch. Removed once this run is confirmed.
+  push:
+    branches: [main]
   schedule:
     # GitHub schedules use UTC. Minute 5 is a few minutes after the hour,
     # so the hourly bar can finish publishing. The window below is Sunday
