@@ -6,7 +6,7 @@
         "level": 25881.5,
         "date": "2026-12-11"
       },
-      "insideSinceAlert": false
+      "insideSinceAlert": true
     },
     "XAUUSD": {
       "lastAlert": null,
