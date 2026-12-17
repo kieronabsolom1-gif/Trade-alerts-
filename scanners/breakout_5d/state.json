@@ -1,0 +1,16 @@
+{
+  "instruments": {
+    "NAS100USD": {
+      "lastAlert": {
+        "direction": "short",
+        "level": 25881.5,
+        "date": "2026-12-11"
+      },
+      "insideSinceAlert": false
+    },
+    "XAUUSD": {
+      "lastAlert": null,
+      "insideSinceAlert": true
+    }
+  }
+}

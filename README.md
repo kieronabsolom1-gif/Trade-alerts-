@@ -1,8 +1,12 @@
 # Trade alerts
 
-Book A checks NAS100, SPX500, US30, and gold once an hour while the market is open, then sends each new alert to your phone. The check runs on GitHub, so alerts still arrive when your computer and your AI assistant are off.
+Three scanners check the markets once an hour while they are open, then send each new alert to your phone. The check runs on GitHub, so alerts still arrive when your computer and your AI assistant are off.
 
-Trading rules are unchanged. This repo only runs the existing scanner and delivers what it prints.
+* **Book A** watches NAS100, SPX500, US30, and gold.
+* **Gold 20-day** watches for a completed daily gold breakout.
+* **5-day breakout** watches Nasdaq and gold during the day, before the daily bar has closed.
+
+Book A's trading rules are unchanged. If one scanner fails, the others still run.
 
 ## Put the alerts on your phone
 
@@ -55,14 +59,18 @@ The **Run workflow** button works at any time. If the market is already closed, 
 
 A private repository on GitHub's free plan includes about **2,000 minutes a month**. This workflow should use **about 1,000 minutes a month**, leaving headroom.
 
-The first GitHub run, including a cold install of Python and Node, finished in about 30 seconds. Later runs reuse those caches. The schedule starts about 122 runs a week, and about 119 of those download data (roughly 520 a month). At under a minute each, that is roughly 300–500 minutes a month. If setup is slower, 1,000 minutes is a safe ceiling. Runs at the edges that find the market already closed add only a little.
+The first GitHub run, with only Book A and a cold install, finished in about 30 seconds. Three scanners share that same hourly job, so plan on about a minute once caches are warm. The schedule starts about 122 runs a week, and about 119 of those download data (roughly 520 a month). At about a minute each, that is roughly 500–700 minutes a month, inside the 2,000. If setup is slower, 1,200 minutes is a safe ceiling. Runs at the edges that find the market already closed add only a little.
 
 Each run stops itself after 8 minutes, so one stuck download cannot use the whole month.
 
 ## Adding another scanner
 
-Each book is a folder under `scanners/` with a `scan.py`. The hourly job runs every one of those, in alphabetical order, and texts whatever new lines it prints. Indented lines stay with the alert above them. Book A is `scanners/book_a/`. Its state file is `scanners/book_a/bookA_state.json`, which GitHub commits back only when a scan changes it.
+Each book is a folder under `scanners/` with a `scan.py`. The hourly job runs every one of those, in alphabetical order, and texts whatever new lines it prints. Indented lines stay with the alert above them. One scanner crashing does not stop the others. GitHub commits a state file only when that scan changed it.
 
-A gold and Nasdaq book can live at `scanners/gold_nasdaq/scan.py` with its own state file in that folder. No workflow change is required.
+* Book A is `scanners/book_a/`. Its state file is `scanners/book_a/bookA_state.json`.
+* Gold 20-day is `scanners/gold_20d/`.
+* The Nasdaq and gold 5-day breakout is `scanners/breakout_5d/`.
 
-Book A paths default to that folder. `BOOKA_BASE`, `BOOKA_SCAN`, and `BOOKA_STATE` override them. `BOOKA_STATE` still replaces the state-file path on its own.
+Another book is another folder with a `scan.py`. No workflow change is required.
+
+Book A paths default to its folder. `BOOKA_BASE`, `BOOKA_SCAN`, and `BOOKA_STATE` override them. `BOOKA_STATE` still replaces the state-file path on its own.

@@ -26,6 +26,7 @@ jobs:
     timeout-minutes: 8
     steps:
       - name: Checkout
+        id: checkout
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -47,11 +48,13 @@ jobs:
         run: npm ci
 
       - name: Run scanners and send new alerts
+        id: scan
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python run_scanners.py
 
       - name: Commit state if it changed
+        if: always() && steps.checkout.outcome == 'success'
         run: |
           set -eu
           git config user.name "github-actions[bot]"

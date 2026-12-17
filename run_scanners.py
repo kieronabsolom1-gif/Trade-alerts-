@@ -15,8 +15,10 @@ GitHub Actions secret). Otherwise messages go to DEFAULT_TOPIC.
 from __future__ import annotations
 
 import os
+import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.request
 from pathlib import Path
@@ -68,6 +70,9 @@ def title_priority_tags(name: str, text: str) -> tuple[str, str, str]:
     def clip(title: str) -> str:
         return title if len(title) <= 180 else title[:177] + "..."
 
+    if first.startswith("GOLD 20-DAY:") or first.startswith("5-DAY BREAKOUT:"):
+        tag = "chart_with_downwards_trend" if "SHORT" in first else "chart_with_upwards_trend"
+        return clip(first), "high", tag
     if first.startswith("NEW SETUP:") and len(parts) >= 3:
         rule = parts[0].split()[-1]
         return (
@@ -138,7 +143,16 @@ def notify_alerts(topic: str, name: str, output: str) -> int:
     return len(alerts)
 
 
-def run_scanners(topic: str) -> int:
+def snapshot_state(folder: Path) -> dict[Path, bytes]:
+    return {path: path.read_bytes() for path in folder.glob("*.json")}
+
+
+def restore_state(snapshot: dict[Path, bytes]) -> None:
+    for path, data in snapshot.items():
+        path.write_bytes(data)
+
+
+def run_scanners(topic: str, notify: bool = True) -> int:
     found = list(iter_scanners())
     if not found:
         print("No scanners found under scanners/*/scan.py", file=sys.stderr)
@@ -146,13 +160,33 @@ def run_scanners(topic: str) -> int:
     failed = False
     for name, script in found:
         print(f"=== {name} ({script.relative_to(ROOT)}) ===", flush=True)
-        proc = subprocess.run(
-            [sys.executable, str(script)],
-            cwd=ROOT,
-            env=os.environ.copy(),
-            capture_output=True,
-            text=True,
-        )
+        before = snapshot_state(script.parent)
+        command = [sys.executable, str(script)]
+        env = os.environ.copy()
+        if not notify:
+            command.append("--dry-run")
+            env["SCAN_DRY_RUN"] = "1"
+            # Book A records alerts inside its own script and does not read
+            # SCAN_DRY_RUN. A dry-run uses a copy so the live file stays put.
+            if script.parent.name == "book_a":
+                scratch = Path(tempfile.mkdtemp(prefix="booka-dry-"))
+                live = script.parent / "bookA_state.json"
+                if live.exists():
+                    shutil.copy(live, scratch / "bookA_state.json")
+                env["BOOKA_STATE"] = str(scratch / "bookA_state.json")
+                env["BOOKA_SCAN"] = str(scratch / "scan")
+        try:
+            proc = subprocess.run(
+                command,
+                cwd=ROOT,
+                env=env,
+                capture_output=True,
+                text=True,
+            )
+        except Exception as exc:
+            print(f"SCAN ERROR: {name} failed to start: {exc}", file=sys.stderr, flush=True)
+            failed = True
+            continue
         if proc.stdout:
             sys.stdout.write(proc.stdout)
             if not proc.stdout.endswith("\n"):
@@ -163,16 +197,27 @@ def run_scanners(topic: str) -> int:
             if not proc.stderr.endswith("\n"):
                 sys.stderr.write("\n")
         sent = 0
+        delivered = False
         try:
-            sent = notify_alerts(topic, name, proc.stdout)
+            if notify:
+                sent = notify_alerts(topic, name, proc.stdout)
+            else:
+                sent = len(split_alerts(proc.stdout))
+                print(f"dry-run: {sent} alert(s) not sent", flush=True)
+            delivered = True
         except Exception as exc:
             print(f"ALERT SEND FAILED for {name}: {exc}", file=sys.stderr, flush=True)
+            restore_state(before)
             failed = True
-        print(f"{name}: {sent} alert(s) sent", flush=True)
+        print(f"{name}: {sent} alert(s) {'sent' if notify else 'found'}", flush=True)
         if proc.returncode != 0:
             print(f"{name} exited {proc.returncode}", file=sys.stderr, flush=True)
             failed = True
-            if sent == 0:
+            # A crash before any text must not keep a half-written dedup.
+            # Alerts that were already delivered keep their state.
+            if sent == 0 or not delivered:
+                restore_state(before)
+            if notify and sent == 0:
                 tail = (proc.stderr or "").strip()[-1200:]
                 body = f"SCAN ERROR: {name} exited {proc.returncode}"
                 if tail:
@@ -195,7 +240,11 @@ def main(argv: list[str]) -> int:
         send_ntfy(topic, TEST_TITLE, TEST_BODY, "default", "white_check_mark")
         print("TEST notification sent", flush=True)
         return 0
-    return run_scanners(topic)
+    dry = "--dry-run" in argv
+    if dry:
+        os.environ["SCAN_DRY_RUN"] = "1"
+        print("dry-run: scanners will not text and will not write state", flush=True)
+    return run_scanners(topic, notify=not dry)
 
 
 if __name__ == "__main__":
