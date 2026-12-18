@@ -100,6 +100,13 @@
       "instrument": "NAS100USD",
       "bar": "2026-12-15 14:00:00-05:00",
       "why": "one side per day"
+    },
+    {
+      "kind": "exit",
+      "rule": "SPX_BB2.5_4h",
+      "instrument": "SPX500USD",
+      "bar": "2026-12-17 11:00:00-05:00",
+      "opened": "2026-12-10T17:14:40-06:00"
     }
   ],
   "day_side_scanner": {

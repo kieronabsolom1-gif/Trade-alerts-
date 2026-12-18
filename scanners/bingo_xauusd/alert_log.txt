@@ -1,2 +1,3 @@
 # One alert per line, starting with YYYY-MM-DD. Three alerts per calendar month.
 2026-12-17 03:37 CT short 3664.99 stop 3736.96 B+
+2026-12-18 05:03 CT short 3681.32 stop 3729.31 A+
