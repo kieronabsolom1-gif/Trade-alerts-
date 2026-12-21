@@ -114,6 +114,18 @@
       "instrument": "NAS100USD",
       "bar": "2026-12-18 10:00:00-05:00",
       "opened": "2026-12-09T12:24:11-06:00"
+    },
+    {
+      "kind": "pending_flip",
+      "rule": "NAS_RSI3_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-20 22:00:00-05:00"
+    },
+    {
+      "kind": "entry",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-20 22:00:00-05:00"
     }
   ],
   "day_side_scanner": {
@@ -126,7 +138,7 @@
       "side": "short"
     },
     "NAS100USD": {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "side": "long"
     }
   },
