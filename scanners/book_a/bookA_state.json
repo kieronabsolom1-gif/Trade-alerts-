@@ -107,6 +107,13 @@
       "instrument": "SPX500USD",
       "bar": "2026-12-17 11:00:00-05:00",
       "opened": "2026-12-10T17:14:40-06:00"
+    },
+    {
+      "kind": "exit",
+      "rule": "NAS_BRK10_4h",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-18 10:00:00-05:00",
+      "opened": "2026-12-09T12:24:11-06:00"
     }
   ],
   "day_side_scanner": {
