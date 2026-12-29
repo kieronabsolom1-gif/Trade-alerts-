@@ -1,4 +1,8 @@
 {
-  "last_bar": "2026-12-28",
-  "last_alert": null
+  "last_bar": "2026-12-29",
+  "last_alert": {
+    "bar": "2026-12-29",
+    "direction": "short",
+    "entry": 3541.915
+  }
 }
