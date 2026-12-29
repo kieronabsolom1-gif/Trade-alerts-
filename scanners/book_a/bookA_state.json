@@ -126,6 +126,12 @@
       "rule": "NAS_BRK10_4h",
       "instrument": "NAS100USD",
       "bar": "2026-12-20 22:00:00-05:00"
+    },
+    {
+      "kind": "pending_flip",
+      "rule": "NAS_IBS10_D",
+      "instrument": "NAS100USD",
+      "bar": "2026-12-28 17:00:00-05:00"
     }
   ],
   "day_side_scanner": {
