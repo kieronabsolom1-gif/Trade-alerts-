@@ -3,10 +3,10 @@
     "NAS100USD": {
       "lastAlert": {
         "direction": "short",
-        "level": 25881.5,
-        "date": "2026-12-11"
+        "level": 27295.62,
+        "date": "2026-12-31"
       },
-      "insideSinceAlert": true
+      "insideSinceAlert": false
     },
     "XAUUSD": {
       "lastAlert": {
