@@ -50,6 +50,7 @@ jobs:
       - name: Run scanners and send new alerts
         id: scan
         env:
+          PAPER_BALANCE: ${{ secrets.PAPER_BALANCE }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python run_scanners.py
 
