@@ -3,3 +3,4 @@ __pycache__/
 *.tmp
 node_modules/
 scanners/*/scan/
+scanners/balance.private.json

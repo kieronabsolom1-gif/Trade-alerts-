@@ -3,7 +3,7 @@
 
 Long when the latest completed daily close is above the prior 20 daily highs
 and above the 200-day average of daily closes. Short is the mirror image.
-Stop is 2 x Wilder ATR(14). Target is 2R. Risk is $1,250 (5% of $25,000).
+Stop is 2 x Wilder ATR(14). Target is 2R. Risk is 5% of the shared balance.
 
 One alert per completed daily close. Re-running the same bar does not text again.
 """
@@ -22,12 +22,12 @@ if str(_SCANNERS) not in sys.path:
     sys.path.insert(0, str(_SCANNERS))
 
 import market_data
+from portfolio import get_balance, sizing
 
 HERE = Path(__file__).resolve().parent
 STATE = Path(os.environ.get("GOLD20_STATE", HERE / "state.json"))
 SCAN = Path(os.environ.get("GOLD20_SCAN", HERE / "scan"))
-ACCOUNT = 25000.0
-RISK_DOLLARS = 1250.0  # 5% of $25,000, per the live alert spec
+RISK_PCT = 0.05
 OZ_PER_LOT = 100.0
 
 
@@ -87,7 +87,9 @@ def alert_text(signal: dict) -> str:
     stop_distance = 2.0 * signal["atr"]
     stop = entry - side * stop_distance
     target = entry + side * 2.0 * stop_distance
-    units = RISK_DOLLARS / stop_distance
+    balance = get_balance()
+    risk_usd = balance * RISK_PCT
+    units = risk_usd / stop_distance
     lots = units / OZ_PER_LOT
     word = signal["direction"].upper()
     lines = [
@@ -97,8 +99,7 @@ def alert_text(signal: dict) -> str:
         f"   entry: {entry:.3f} (completed daily close)",
         f"   stop loss: {stop:.3f} (2 x ATR)",
         f"   take profit: {target:.3f} (2R)",
-        f"   size: {units:.4f} units ({lots:.4f} lots, 100 oz = 1 lot)",
-        "   risk: $1,250 (5% of $25,000)",
+        "   " + sizing(f"{units:.4f} units ({lots:.4f} lots, 100 oz = 1 lot)", RISK_PCT, balance),
         f"   20-day high: {signal['prior_high']:.3f}",
         f"   20-day low: {signal['prior_low']:.3f}",
         f"   200-day SMA: {signal['sma']:.3f}",

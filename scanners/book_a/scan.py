@@ -7,12 +7,12 @@ from zoneinfo import ZoneInfo
 _HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, str(Path(_HERE).parent))
 import market_data
+from portfolio import get_balance, sizing, public_output
 
 BASE = os.environ.get("BOOKA_BASE", _HERE)
 SCAN = os.environ.get("BOOKA_SCAN", os.path.join(BASE, "scan"))
 STATE = os.environ.get("BOOKA_STATE", os.path.join(BASE, "bookA_state.json"))
 NY = ZoneInfo("America/New_York")
-EQ = 50000.0
 CAP = float("inf")  # Kieron removed the 5% total-risk cap on Dec 8, 2026
 # ---- added Dec 9, 2026 per Kieron (see doc block below COMPS) ----
 # One side per day: strong-confirmation parameters (consolidation range / breakout code kept only for this rule)
@@ -224,9 +224,10 @@ def position_notes(tk, side, size, state, strong_used):
         notes.append(f"FLIP ({'strong ' if strong_used else ''}confirmation): close the opposite open position on {tk} ({desc}). "
                      f"TradingView paper nets positions per symbol, so both cannot coexist.")
     if same:
+        qty = "" if public_output() else f" ({size:.4f} units)"
         desc = "; ".join(f"{t.get('rule')} {t.get('side')} {t.get('size')} @ {t.get('entry')}" for t in same)
         notes.append(f"SAME-DIRECTION ADD to open {desc}. TradingView paper nets positions per symbol, so set this trade's own "
-                     f"SL/TP as separate partial-quantity exit orders sized to this trade only ({size:.4f} units), not the combined position's bracket.")
+                     f"SL/TP as separate partial-quantity exit orders sized to this trade only{qty}, not the combined position's bracket.")
     return notes
 
 
@@ -238,7 +239,8 @@ def emit_plan(label, tk, fam, p, risk, side, entry_bar, entry_desc, bar_label, b
     entry = float(I["c"][entry_bar])
     stop_px = entry - side * stop_dist
     tp_px = (entry + side * tgt_dist) if tgt_dist and tgt_dist > 0 else None
-    risk_d = EQ * risk
+    balance = get_balance()
+    risk_d = balance * risk
     size = risk_d / stop_dist if stop_dist > 0 else 0.0
     after = sum(float(t.get("risk_pct", 0) or 0) for t in state.get("open", [])) + risk
     tp_txt = f"take profit {tp_px:.3f}" if tp_px is not None else exit_rule_text(fam, p, side)
@@ -247,8 +249,8 @@ def emit_plan(label, tk, fam, p, risk, side, entry_bar, entry_desc, bar_label, b
     keep_txt = " Keep the original position." if opp else ""
     lines.append(
         f"NEW SETUP: rule {label} | {tk} | {direction} | entry {entry:.3f} ({entry_desc}) | "
-        f"stop loss {stop_px:.3f} | {tp_txt} | size {size:.4f} OANDA units | "
-        f"risk ${risk_d:,.0f} ({risk*100:.2f}% of $50,000) | total open risk after it {after*100:.2f}% (no cap) | "
+        f"stop loss {stop_px:.3f} | {tp_txt} | "
+        f"{sizing(f'{size:.4f} OANDA units', risk, balance)} | total open risk after it {after*100:.2f}% (no cap) | "
         f"bar {bar_label} | data: Dukascopy bid hourly, resampled to 17:00 NY daily / 18:00 NY 4h"
     )
     if extra:

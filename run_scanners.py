@@ -163,7 +163,9 @@ def run_scanners(topic: str, notify: bool = True) -> int:
         before = snapshot_state(script.parent)
         command = [sys.executable, str(script)]
         env = os.environ.copy()
-        if not notify:
+        if notify:
+            env["PUBLIC_ALERTS"] = "1"
+        else:
             command.append("--dry-run")
             env["SCAN_DRY_RUN"] = "1"
             # Book A records alerts inside its own script and does not read
@@ -187,7 +189,7 @@ def run_scanners(topic: str, notify: bool = True) -> int:
             print(f"SCAN ERROR: {name} failed to start: {exc}", file=sys.stderr, flush=True)
             failed = True
             continue
-        if proc.stdout:
+        if proc.stdout and not notify:
             sys.stdout.write(proc.stdout)
             if not proc.stdout.endswith("\n"):
                 sys.stdout.write("\n")
@@ -235,7 +237,7 @@ def main(argv: list[str]) -> int:
     if source == "secret":
         print("ntfy topic: NTFY_TOPIC secret", flush=True)
     else:
-        print(f"ntfy topic: built-in fallback {topic}", flush=True)
+        print("ntfy topic: built-in fallback", flush=True)
     if "--test" in argv:
         send_ntfy(topic, TEST_TITLE, TEST_BODY, "default", "white_check_mark")
         print("TEST notification sent", flush=True)

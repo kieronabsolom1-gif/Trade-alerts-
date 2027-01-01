@@ -1,4 +1,4 @@
-"""Shared clock, balance, and bar helpers for Bingo's scanners.
+"""Shared clock and bar helpers for Bingo's scanners.
 
 Hourly candles stay timezone-aware (Dukascopy timestamps are UTC). Session
 days and 4h buckets are built in America/New_York with wall-clock hours.
@@ -22,9 +22,7 @@ import market_data
 CT = ZoneInfo("America/Chicago")
 NY = market_data.NY
 SCANNERS = Path(__file__).resolve().parent
-BALANCE_PATH = Path(os.environ.get("ACCOUNT_BALANCE_FILE", SCANNERS / "account_balance.json"))
 NEWS_PATH = Path(os.environ.get("USD_NEWS_CALENDAR", SCANNERS / "usd_news_calendar.csv"))
-FALLBACK_BALANCE = 24959.42
 GROUP_LINE = "Setup found — check with the group (Market Condition & open positions) before staging."
 HYBRID_EXIT = "half off at 3R, stop to breakeven, trail the rest at 3x daily ATR"
 
@@ -35,14 +33,6 @@ def dry_run() -> bool:
 
 def now_ct() -> datetime:
     return datetime.now(CT)
-
-
-def get_balance() -> tuple[float, str]:
-    try:
-        data = json.loads(BALANCE_PATH.read_text())
-        return float(data["balance"]), "account_balance.json"
-    except Exception:
-        return FALLBACK_BALANCE, "fallback $24,959.42"
 
 
 def news_on(day) -> str | None:

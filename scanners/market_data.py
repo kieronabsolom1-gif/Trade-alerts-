@@ -56,6 +56,7 @@ def download_h1(scan_dir: Path, symbols: list[str], days: int = 560) -> None:
                     str(scan_dir.resolve() / f"{code}-h1-{frm}-{to}.csv"),
                 ],
                 cwd=ROOT,
+                env={k: v for k, v in os.environ.items() if k not in ("PAPER_BALANCE", "NTFY_TOPIC")},
                 stdout=log,
                 stderr=subprocess.STDOUT,
             ),

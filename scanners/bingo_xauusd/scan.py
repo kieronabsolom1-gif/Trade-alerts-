@@ -23,6 +23,7 @@ if str(_SCANNERS) not in sys.path:
 
 import bingo_lib
 import market_data
+from portfolio import get_balance, sizing
 
 HERE = Path(__file__).resolve().parent
 SEEN = Path(os.environ.get("BINGO_XAU_SEEN", HERE / "seen.json"))
@@ -102,7 +103,8 @@ def find_setup(hourly: pd.DataFrame, daily: pd.DataFrame, bars: pd.DataFrame) ->
     return found
 
 
-def alert_text(setup: dict, balance: float, source: str) -> str:
+def alert_text(setup: dict) -> str:
+    balance = get_balance()
     risk_usd = balance * RISK_PCT
     ounces = risk_usd / setup["risk"]
     word = setup["direction"].upper()
@@ -118,8 +120,7 @@ def alert_text(setup: dict, balance: float, source: str) -> str:
         f"   stop loss: {setup['stop']:.3f} (beyond the swing)",
         f"   take profit: {setup['target']:.3f} (3R, half off)",
         f"   exit: {bingo_lib.HYBRID_EXIT} ({setup['atr'] * 3:.3f})",
-        f"   size: {ounces:.2f} oz ({ounces / 100:.3f} lots, 100 oz = 1 lot)",
-        f"   risk: ${risk_usd:,.2f} (3.75% of ${balance:,.2f}, {source})",
+        "   " + sizing(f"{ounces:.2f} oz ({ounces / 100:.3f} lots, 100 oz = 1 lot)", RISK_PCT, balance),
         f"   daily close {setup['daily_close']:.3f} vs 50-day SMA {setup['sma50']:.3f}",
         "   R:R: 3.0",
         f"   4h bar: {setup['bar']}",
@@ -164,8 +165,7 @@ def main() -> int:
     if seen.intersection(keys):
         print(f"Bingo XAUUSD: already seen {keys[0]}", file=sys.stderr)
         return 0
-    balance, source = bingo_lib.get_balance()
-    print(alert_text(setup, balance, source))
+    print(alert_text(setup))
     seen.update(keys)
     bingo_lib.save_json(SEEN, sorted(seen))
     bingo_lib.append_log(

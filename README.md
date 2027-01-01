@@ -79,3 +79,14 @@ The weekday noon all-clear note was not added. It calls `hybrid_s2a.py` and read
 Another book is another folder with a `scan.py`. No workflow change is required.
 
 Book A paths default to its folder. `BOOKA_BASE`, `BOOKA_SCAN`, and `BOOKA_STATE` override them. `BOOKA_STATE` still replaces the state-file path on its own.
+
+## Shared paper balance
+
+All five scanners size new entries from the same GitHub Actions secret, `PAPER_BALANCE`.
+Update it to the TradingView paper account balance in USD after realized changes.
+This is a snapshot. There is no automatic TradingView connection in this workflow.
+The old account_balance.json is historical only. Each strategy keeps its own percentage.
+For local dry runs, set PAPER_BALANCE or use an ignored scanners/balance.private.json
+with a positive numeric balance field. Keep local output private. Notifications and
+Actions show percentages only because position sizes can reveal the balance.
+Run `python -m unittest test_portfolio` to test sizing without sending alerts.

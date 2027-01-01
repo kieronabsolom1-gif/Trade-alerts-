@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""5-day breakout alerts for Nasdaq (4% of $50,000) and gold (3% of $50,000).
+"""5-day breakout alerts for Nasdaq (4%) and gold (3%) on the shared balance.
 
 Levels come from completed 17:00 New York daily bars: the prior 5 daily highs
 and lows, the 200-day average, and Wilder ATR(14). The trigger is the latest
@@ -25,14 +25,15 @@ if str(_SCANNERS) not in sys.path:
     sys.path.insert(0, str(_SCANNERS))
 
 import market_data
+from portfolio import get_balance, sizing
 
 HERE = Path(__file__).resolve().parent
 STATE = Path(os.environ.get("BREAKOUT5_STATE", HERE / "state.json"))
 SCAN = Path(os.environ.get("BREAKOUT5_SCAN", HERE / "scan"))
 
 BOOKS = (
-    {"symbol": "NAS100USD", "risk": 2000.0, "risk_pct": 0.04, "account": 50000.0, "lot": "contracts"},
-    {"symbol": "XAUUSD", "risk": 1500.0, "risk_pct": 0.03, "account": 50000.0, "lot": "lots"},
+    {"symbol": "NAS100USD", "risk_pct": 0.04, "lot": "contracts"},
+    {"symbol": "XAUUSD", "risk_pct": 0.03, "lot": "lots"},
 )
 LEVEL_TOLERANCE = 1e-4
 
@@ -109,12 +110,13 @@ def alert_text(book: dict, snapshot: dict, direction: str) -> str:
     stop_distance = 2.0 * snapshot["atr"]
     stop = entry - side * stop_distance
     target = entry * (1.0 + side * 0.03)
-    units = book["risk"] / stop_distance
+    balance = get_balance()
+    risk_usd = balance * book["risk_pct"]
+    units = risk_usd / stop_distance
     if book["symbol"] == "XAUUSD":
         size = f"{units:.4f} units ({units / 100:.4f} lots, 100 oz = 1 lot)"
     else:
         size = f"{units:.4f} units (about {units:.2f} contracts)"
-    pct = book["risk_pct"] * 100
     word = direction.upper()
     when = pd.Timestamp(snapshot["price_time"]).tz_convert(market_data.NY)
     lines = [
@@ -125,8 +127,7 @@ def alert_text(book: dict, snapshot: dict, direction: str) -> str:
         f"   entry: {entry:.3f} (latest hourly close {when:%Y-%m-%d %H:%M} NY)",
         f"   stop loss: {stop:.3f} (2 x daily ATR)",
         f"   take profit: {target:.3f} ({'+' if side == 1 else '-'}3% from entry)",
-        f"   size: {size}",
-        f"   risk: ${book['risk']:,.0f} ({pct:.0f}% of ${book['account']:,.0f})",
+        "   " + sizing(size, book["risk_pct"], balance),
         f"   5-day high: {snapshot['high']:.3f}",
         f"   5-day low: {snapshot['low']:.3f}",
         f"   200-day SMA: {snapshot['sma']:.3f}",

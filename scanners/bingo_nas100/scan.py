@@ -25,6 +25,7 @@ if str(_SCANNERS) not in sys.path:
 
 import bingo_lib
 import market_data
+from portfolio import get_balance, sizing
 
 HERE = Path(__file__).resolve().parent
 PENDING = Path(os.environ.get("BINGO_NAS_PENDING", HERE / "pending.json"))
@@ -145,7 +146,8 @@ def review(setup: dict, hourly: pd.DataFrame, ema20: pd.Series, ema50: pd.Series
     return "pending", None, None
 
 
-def alert_text(setup: dict, entry: float, when: pd.Timestamp, balance: float, source: str) -> str:
+def alert_text(setup: dict, entry: float, when: pd.Timestamp) -> str:
+    balance = get_balance()
     atr = float(setup["atr"])
     if setup["kind"] == "donchian":
         stop = entry - 2 * atr
@@ -169,8 +171,7 @@ def alert_text(setup: dict, entry: float, when: pd.Timestamp, balance: float, so
         + (" (2 x daily ATR)" if setup["kind"] == "donchian" else " (swing low)"),
         f"   take profit: {target:.3f} (3R, half off)",
         f"   exit: {bingo_lib.HYBRID_EXIT} ({atr * 3:.3f})",
-        f"   size: {units:.2f} units (index points x $1)",
-        f"   risk: ${balance * RISK_PCT:,.2f} (4.5% of ${balance:,.2f}, {source})",
+        "   " + sizing(f"{units:.2f} units (index points x $1)", RISK_PCT, balance),
         "   R:R: 3.0",
         f"   data: {market_data.DATA_SOURCE}",
     ]
@@ -235,14 +236,13 @@ def main() -> int:
 
     month = moment.strftime("%Y-%m")
     room = 3 - bingo_lib.month_count(LOG, month)
-    balance, source = bingo_lib.get_balance()
     sent = 0
     for setup, when, price in confirmed:
         if room <= 0:
             print(f"Bingo NAS100: monthly cap reached, dropped {setup['id']}", file=sys.stderr)
             continue
         close_time = pd.Timestamp(when) + pd.Timedelta(hours=1)
-        print(alert_text(setup, float(price), close_time, balance, source))
+        print(alert_text(setup, float(price), close_time))
         bingo_lib.append_log(
             LOG,
             f"{moment.strftime('%Y-%m-%d %H:%M')} CT long {float(price):.2f} {setup['kind']} {setup['id']}",
