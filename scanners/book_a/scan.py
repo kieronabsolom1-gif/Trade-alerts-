@@ -1,9 +1,13 @@
-import pandas as pd, numpy as np, json, glob, os, subprocess
-from datetime import datetime, timedelta
+import pandas as pd, numpy as np, json, glob, os, sys
+from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 # Paths only. Repo-relative defaults; BOOKA_BASE, BOOKA_SCAN, and BOOKA_STATE override them.
 _HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, str(Path(_HERE).parent))
+import market_data
+
 BASE = os.environ.get("BOOKA_BASE", _HERE)
 SCAN = os.environ.get("BOOKA_SCAN", os.path.join(BASE, "scan"))
 STATE = os.environ.get("BOOKA_STATE", os.path.join(BASE, "bookA_state.json"))
@@ -399,19 +403,6 @@ def market_closed(now):
         return True
     return False
 
-def download():
-    os.makedirs(SCAN, exist_ok=True)
-    frm = (datetime.now(NY) - timedelta(days=560)).strftime("%Y-%m-%d")
-    to = (datetime.now(NY) + timedelta(days=1)).strftime("%Y-%m-%d")
-    procs = []
-    for code in SYMS.values():
-        for old in glob.glob(f"{SCAN}/{code}-h1-*.csv"):
-            os.remove(old)
-        procs.append(subprocess.Popen(
-            ["npx", "-y", "dukascopy-node", "-i", code, "-from", frm, "-to", to, "-t", "h1", "-p", "bid", "-f", "csv", "-dir", SCAN],
-            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL))
-    return all(p.wait() == 0 for p in procs)
-
 def load_hourly(tk):
     fs = sorted(glob.glob(f"{SCAN}/{SYMS[tk]}-h1-*.csv"))
     if not fs:
@@ -591,7 +582,12 @@ def main():
     now_ts = pd.Timestamp(now)
     if market_closed(now):
         return
-    if not download():
+    try:
+        market_data.download_h1(Path(SCAN), list(SYMS))
+    except market_data.NoCurrentData as exc:
+        print(exc, file=sys.stderr)
+        return
+    except RuntimeError:
         print("SCAN ERROR: Dukascopy download failed")
         return
     data = {}

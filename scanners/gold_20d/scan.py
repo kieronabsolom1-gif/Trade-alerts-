@@ -119,6 +119,9 @@ def main() -> int:
         now = pd.Timestamp.now(tz=market_data.NY)
         daily = market_data.completed_daily(hourly, now)
         signal = evaluate(daily)
+    except market_data.NoCurrentData as exc:
+        print(exc, file=sys.stderr)
+        return 0
     except Exception as exc:
         print(f"SCAN ERROR: Gold 20-day {exc}")
         return 1

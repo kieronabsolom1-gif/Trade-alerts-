@@ -151,6 +151,9 @@ def main() -> int:
             book["symbol"]: levels_and_price(market_data.load_hourly(SCAN, book["symbol"]), now)
             for book in BOOKS
         }
+    except market_data.NoCurrentData as exc:
+        print(exc, file=sys.stderr)
+        return 0
     except Exception as exc:
         print(f"SCAN ERROR: 5-day breakout {exc}")
         return 1

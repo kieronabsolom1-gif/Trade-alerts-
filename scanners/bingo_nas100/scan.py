@@ -193,6 +193,9 @@ def main() -> int:
         daily = market_data.completed_daily(hourly, now)
         bars = bingo_lib.four_hour_bars(hourly, now)
         ema20, ema50 = emas(hourly)
+    except market_data.NoCurrentData as exc:
+        print(exc, file=sys.stderr)
+        return 0
     except Exception as exc:
         print(f"SCAN ERROR: Bingo NAS100 {exc}")
         return 1

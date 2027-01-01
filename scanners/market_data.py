@@ -11,6 +11,7 @@ from __future__ import annotations
 import glob
 import os
 import subprocess
+import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -21,10 +22,16 @@ import pandas as pd
 NY = ZoneInfo("America/New_York")
 ROOT = Path(__file__).resolve().parents[1]
 DUKA = {
+    "SPX500USD": "usa500idxusd",
+    "US30USD": "usa30idxusd",
     "XAUUSD": "xauusd",
     "NAS100USD": "usatechidxusd",
 }
 DATA_SOURCE = "Dukascopy bid hourly, 17:00 New York daily sessions"
+
+
+class NoCurrentData(RuntimeError):
+    """The active month has no hourly records yet."""
 
 
 def download_h1(scan_dir: Path, symbols: list[str], days: int = 560) -> None:
@@ -45,9 +52,8 @@ def download_h1(scan_dir: Path, symbols: list[str], days: int = 560) -> None:
             log,
             subprocess.Popen(
                 [
-                    "npx", "-y", "dukascopy-node",
-                    "-i", code, "-from", frm, "-to", to,
-                    "-t", "h1", "-p", "bid", "-f", "csv", "-dir", str(scan_dir),
+                    "node", str(ROOT / "scanners/download_h1.cjs"), code, frm, to,
+                    str(scan_dir.resolve() / f"{code}-h1-{frm}-{to}.csv"),
                 ],
                 cwd=ROOT,
                 stdout=log,
@@ -55,13 +61,20 @@ def download_h1(scan_dir: Path, symbols: list[str], days: int = 560) -> None:
             ),
         ))
     failed = []
+    empty = []
     for symbol, log, proc in procs:
         code = proc.wait()
         log.close()
-        if code != 0:
+        if code == 75:
+            empty.append(symbol)
+        elif code != 0:
+            print(symbol, Path(log.name).read_text()[-500:], file=sys.stderr)
             failed.append(symbol)
     if failed:
         raise RuntimeError("Dukascopy download failed for " + ", ".join(failed))
+    if empty:
+        raise NoCurrentData("No current-month data for " + ", ".join(empty)
+                            + ". Retrying next scheduled scan.")
 
 
 def load_hourly(scan_dir: Path, symbol: str) -> pd.DataFrame:

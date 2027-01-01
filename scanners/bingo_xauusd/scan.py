@@ -150,6 +150,9 @@ def main() -> int:
         daily = market_data.completed_daily(hourly, now)
         bars = bingo_lib.four_hour_bars(hourly, now)
         setup = find_setup(hourly, daily, bars)
+    except market_data.NoCurrentData as exc:
+        print(exc, file=sys.stderr)
+        return 0
     except Exception as exc:
         print(f"SCAN ERROR: Bingo XAUUSD {exc}")
         return 1
